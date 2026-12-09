@@ -1,0 +1,7 @@
+{
+  "appId": "com.unofun.game",
+  "appName": "Uno Fun",
+  "webDir": "www",
+  "backgroundColor": "#070A12",
+  "android": { "allowMixedContent": false }
+}
